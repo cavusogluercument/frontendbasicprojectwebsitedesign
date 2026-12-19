@@ -1,0 +1,12 @@
+{
+  "name": "ec-studio-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive E&C Studio portfolio website",
+  "scripts": {
+    "check": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
