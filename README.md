@@ -4,6 +4,8 @@ A responsive, single-page creative studio website built with semantic HTML, mode
 
 ![E&C Studio](assets/og-cover.svg)
 
+**Live website:** https://cavusogluercument.github.io/frontendbasicprojectwebsitedesign/
+
 ## Overview
 
 E&C Studio is an agency-style landing page concept. It combines an editorial layout, a restrained dark palette, mint accents and custom CSS artwork to present digital design and development services.
@@ -11,12 +13,14 @@ E&C Studio is an agency-style landing page concept. It combines an editorial lay
 ## Features
 
 - Responsive desktop, tablet and mobile layouts
-- Accessible navigation with a mobile menu
-- Semantic HTML landmarks and skip link
+- Accessible mobile navigation with Escape-key and outside-click support
+- Semantic HTML landmarks, skip link and visible keyboard focus
 - Reduced-motion preference support
 - Custom CSS illustrations and project mockups
 - Services, selected concepts, process, about and contact sections
-- SEO metadata and social sharing artwork
+- Canonical URL, Open Graph metadata and JSON-LD structured data
+- XML sitemap, robots.txt and branded 404 page
+- Automated quality checks and GitHub Pages deployment
 - No framework or runtime dependencies
 
 ## Tech stack
@@ -25,6 +29,7 @@ E&C Studio is an agency-style landing page concept. It combines an editorial lay
 - CSS3: Grid, Flexbox, custom properties and media queries
 - Vanilla JavaScript
 - Google Fonts: DM Sans and Manrope
+- GitHub Actions
 
 ## Getting started
 
@@ -40,33 +45,49 @@ No build step is required.
 ## Project structure
 
     .
+    ├── .github/
+    │   └── workflows/
+    │       ├── deploy.yml
+    │       └── quality.yml
     ├── assets/
     │   ├── favicon.svg
     │   └── og-cover.svg
+    ├── scripts/
+    │   └── validate.mjs
+    ├── 404.html
     ├── app.js
     ├── index.html
+    ├── package.json
+    ├── robots.txt
+    ├── sitemap.xml
     ├── style.css
     └── README.md
 
-## Customization
+## Quality checks
 
-- Update brand copy and contact details in index.html.
-- Change the color system in the :root block in style.css.
-- Add real, permission-cleared project imagery to replace the CSS concept mockups.
-- Replace the example contact address before production.
+Run locally with Node.js 20 or newer:
+
+    npm run check
+
+The validation script checks essential HTML metadata, internal anchor targets, required assets, responsive CSS, keyboard focus styles and mobile navigation behavior.
+
+GitHub Actions runs the same checks on pushes and pull requests targeting main.
 
 ## Deployment
 
-The project is static and can be hosted on GitHub Pages, Netlify, Vercel or any static hosting provider.
+The site is deployed to GitHub Pages from the main branch using .github/workflows/deploy.yml.
 
-## Accessibility and quality
+## Customization
 
-The page includes a skip link, labelled navigation, keyboard-operable menu, semantic section headings and reduced-motion support. Verify the final deployment with Lighthouse and a manual keyboard/mobile pass.
+- Update brand copy and contact destinations in index.html.
+- Change the color system in the :root block in style.css.
+- Replace CSS concept mockups with real, permission-cleared project imagery when available.
+- Update canonical, sitemap and structured-data URLs if the deployment domain changes.
+
+## Project notes
+
+The portfolio tiles are illustrative design concepts, not claims of completed client engagements. The contact call-to-action currently links to the project owner's GitHub profile.
 
 ## License
 
-Released under the MIT License. See LICENSE.
-
----
-
-Designed and built as an independent frontend portfolio concept by E&C Studio.
+MIT — see [LICENSE](LICENSE).
