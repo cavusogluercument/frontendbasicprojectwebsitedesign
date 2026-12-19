@@ -57,14 +57,25 @@ No build step is required.
     .
     ├── .github/
     │   └── workflows/
+    │       ├── browser.yml
     │       ├── deploy.yml
+    │       ├── lighthouse.yml
+    │       ├── portfolio.yml
     │       └── quality.yml
     ├── assets/
+    │   ├── screenshots/
+    │   │   ├── desktop.png
+    │   │   ├── mobile.png
+    │   │   ├── small-mobile.png
+    │   │   └── tablet.png
     │   ├── favicon.svg
     │   └── og-cover.svg
     ├── scripts/
+    │   ├── browser-check.mjs
     │   └── validate.mjs
     ├── 404.html
+    ├── CHANGELOG.md
+    ├── LICENSE
     ├── app.js
     ├── index.html
     ├── package.json
@@ -87,7 +98,7 @@ GitHub Actions runs the same checks on pushes and pull requests targeting main.
 
 The browser workflow runs Chromium checks at 1440, 768, 390 and 320 pixels, including mobile menu interaction, JavaScript runtime errors and horizontal overflow. Full-page PNG screenshots are available as the `website-screenshots` artifact on completed [browser workflow runs](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/workflows/browser.yml).
 
-Verified browser test: [successful Chromium run and screenshots](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/runs/50518748836). Screenshots are retained by GitHub Actions for a limited period.
+Verified browser test: [successful Chromium run and screenshots](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/runs/50518748836). Verified screenshots are committed permanently under `assets/screenshots/` and embedded above.
 
 ## Performance audits
 
