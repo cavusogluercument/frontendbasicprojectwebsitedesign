@@ -1,0 +1,42 @@
+name: Publish portfolio screenshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/portfolio.yml'
+permissions:
+  contents: write
+jobs:
+  screenshots:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Capture verified screenshots
+        run: |
+          python3 -m http.server 8000 >/tmp/ec-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/browser-check.mjs
+      - name: Save screenshots and update README
+        run: |
+          mkdir -p assets/screenshots
+          cp screenshots/*.png assets/screenshots/
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('README.md')
+          s = p.read_text()
+          if '## Website previews' not in s:
+              s = s.replace('## Overview', '## Website previews\n\n### Desktop\n\n![Desktop website screenshot](assets/screenshots/desktop.png)\n\n### Mobile\n\n![Mobile website screenshot](assets/screenshots/mobile.png)\n\n## Overview', 1)
+              p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/screenshots README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "docs: publish verified website screenshots"
+          git push origin HEAD:main
