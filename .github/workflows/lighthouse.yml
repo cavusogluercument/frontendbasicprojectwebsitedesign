@@ -1,0 +1,27 @@
+name: Lighthouse audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run Lighthouse
+        run: |
+          mkdir -p reports
+          python3 -m http.server 8000 >/tmp/ec-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          npx --yes lighthouse@12.8.2 http://127.0.0.1:8000/ --chrome-flags="--headless --no-sandbox" --output=html --output=json --output-path=reports/mobile
+          npx --yes lighthouse@12.8.2 http://127.0.0.1:8000/ --preset=desktop --chrome-flags="--headless --no-sandbox" --output=html --output=json --output-path=reports/desktop
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse-reports
+          path: reports/
