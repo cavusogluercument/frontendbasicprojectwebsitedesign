@@ -1,79 +1,72 @@
-# FRONTENDBASİCPROJECTDESİGN
+# E&C Studio — Digital Experiences
 
-EN 
+A responsive, single-page creative studio website built with semantic HTML, modern CSS and vanilla JavaScript.
 
-Simple Website Design Project
+![E&C Studio](assets/og-cover.svg)
 
-This project involves demonstrating basic HTML and CSS usage to create a fundamental web design. Here are the key features of the project:
+## Overview
 
-Navigation Menu
+E&C Studio is an agency-style landing page concept. It combines an editorial layout, a restrained dark palette, mint accents and custom CSS artwork to present digital design and development services.
 
-Logo: A logo named "LOGO" is present on the page.
+## Features
 
-Menu Links: A menu containing page links such as Home, About Us, Services, Products, and Contact is included.
+- Responsive desktop, tablet and mobile layouts
+- Accessible navigation with a mobile menu
+- Semantic HTML landmarks and skip link
+- Reduced-motion preference support
+- Custom CSS illustrations and project mockups
+- Services, selected concepts, process, about and contact sections
+- SEO metadata and social sharing artwork
+- No framework or runtime dependencies
 
-Central Section
+## Tech stack
 
-Title: A title at the top of the page with the heading "Simple Website."
+- HTML5
+- CSS3: Grid, Flexbox, custom properties and media queries
+- Vanilla JavaScript
+- Google Fonts: DM Sans and Manrope
 
-Welcome Message: A welcome message is featured under the heading "WELCOME."
+## Getting started
 
-Buttons
+No build step is required.
 
-"Read More" Button: A button labeled "Read More..." is provided to direct users to more information.
+1. Clone the repository.
+2. Open index.html in your browser, or run a local static server:
 
-Subscription Button: A button labeled "Subscribe Now!" is included to guide users to subscribe.
+    python -m http.server 8000
 
-Style and Design
+3. Visit http://localhost:8000.
 
-CSS File: The style.css file contains the style and design specifications for the page.
-Responsive Design
+## Project structure
 
-The page incorporates responsive design features to ensure a user-friendly experience on different devices.
+    .
+    ├── assets/
+    │   ├── favicon.svg
+    │   └── og-cover.svg
+    ├── app.js
+    ├── index.html
+    ├── style.css
+    └── README.md
 
-Progress and Development
+## Customization
 
-While establishing a basic structure, the project can be expanded by adding more page content, detailed styling, interactive elements, and advanced navigation.
+- Update brand copy and contact details in index.html.
+- Change the color system in the :root block in style.css.
+- Add real, permission-cleared project imagery to replace the CSS concept mockups.
+- Replace the example contact address before production.
 
-It serves as a starting point for those looking to enhance their basic web design skills and incorporate advanced features.
+## Deployment
 
-TR
+The project is static and can be hosted on GitHub Pages, Netlify, Vercel or any static hosting provider.
 
-Basit Web Sitesi Tasarımı Projesi
+## Accessibility and quality
 
-Bu proje, temel bir web sitesi tasarımını gösteren basit HTML ve CSS kullanımını içermektedir. İşte projenin temel özellikleri:
+The page includes a skip link, labelled navigation, keyboard-operable menu, semantic section headings and reduced-motion support. Verify the final deployment with Lighthouse and a manual keyboard/mobile pass.
 
-1. Navigasyon Menüsü
-   
-Logo: Sayfa üzerinde "LOGO" adında bir logo bulunmaktadır.
+## License
 
-Menü Bağlantıları: Ana Sayfa, Hakkımızda, Hizmetler, Ürünler ve İletişim gibi sayfa bağlantıları içeren bir menü bulunur.
+Released under the MIT License. See LICENSE.
 
-2. Merkezi Bölüm
-   
-Başlık: "Basit Web Sitesine" başlığı ile sayfa başında bir başlık bulunmaktadır.
+---
 
-Hoşgeldiniz Mesajı: "HOŞGELDİNİZ" başlığı altında bir hoşgeldiniz mesajı yer almaktadır.
-
-3. Butonlar
-   
-Daha Fazla Butonu: Kullanıcıları daha fazla bilgiye yönlendirmek amacıyla "Daha Fazla..." butonu bulunur.
-
-Abonelik Butonu: Kullanıcıları abone olmaya yönlendirmek için "Abone Ol!" butonu bulunur.
-
-4. Stil ve Tasarım
-   
-CSS Dosyası: style.css dosyası, sayfanın stil ve tasarım özelliklerini içermektedir.
-
-6. Responsive Tasarım
-   
-Sayfa, farklı cihazlarda kullanıcı dostu bir deneyim sağlamak amacıyla responsive tasarım özelliklerini içerir.
-
-8. İlerleme ve Geliştirme
-   
-Bu proje, temel bir yapıyı oluştururken, daha fazla sayfa içeriği, detaylı stillemeler, etkileşimli öğeler ve gelişmiş navigasyon gibi özellikler eklenerek genişletilebilir. Proje, temel web tasarım becerilerini geliştirmek ve ileri düzey özellikleri eklemek isteyenler için bir başlangıç ​​noktası olarak kullanılabilir.
-
-
-
-
-
+Designed and built as an independent frontend portfolio concept by E&C Studio.
