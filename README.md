@@ -73,6 +73,10 @@ The validation script checks essential HTML metadata, internal anchor targets, r
 
 GitHub Actions runs the same checks on pushes and pull requests targeting main.
 
+## Browser tests and screenshots
+
+The browser workflow runs Chromium checks at 1440, 768, 390 and 320 pixels, including mobile menu interaction, JavaScript runtime errors and horizontal overflow. Full-page PNG screenshots are available as the `website-screenshots` artifact on completed [browser workflow runs](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/workflows/browser.yml).
+
 ## Deployment
 
 The site is deployed to GitHub Pages from the main branch using .github/workflows/deploy.yml.
