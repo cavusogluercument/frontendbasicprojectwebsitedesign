@@ -81,7 +81,7 @@ Verified browser test: [successful Chromium run and screenshots](https://github.
 
 ## Performance audits
 
-The [Lighthouse workflow](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/workflows/lighthouse.yml) generates mobile and desktop HTML and JSON reports covering performance, accessibility, best practices and SEO. Reports are available as workflow artifacts; scores are not claimed until measured.
+The [Lighthouse workflow](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/workflows/lighthouse.yml) generates mobile and desktop HTML and JSON reports covering performance, accessibility, best practices and SEO. Reports are available as workflow artifacts. [Verified successful mobile and desktop audit](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/runs/50518796572). Individual scores are available in the report; no score threshold is claimed.
 
 ## Deployment
 
