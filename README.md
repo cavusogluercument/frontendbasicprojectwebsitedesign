@@ -6,6 +6,16 @@ A responsive, single-page creative studio website built with semantic HTML, mode
 
 **Live website:** https://cavusogluercument.github.io/frontendbasicprojectwebsitedesign/
 
+## Website previews
+
+### Desktop
+
+![Desktop website screenshot](assets/screenshots/desktop.png)
+
+### Mobile
+
+![Mobile website screenshot](assets/screenshots/mobile.png)
+
 ## Overview
 
 E&C Studio is an agency-style landing page concept. It combines an editorial layout, a restrained dark palette, mint accents and custom CSS artwork to present digital design and development services.
