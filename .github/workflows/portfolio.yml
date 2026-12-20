@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/portfolio.yml'
+      - 'scripts/browser-check.mjs'
 permissions:
   contents: write
 jobs:
@@ -26,13 +27,20 @@ jobs:
         run: |
           mkdir -p assets/screenshots
           cp screenshots/*.png assets/screenshots/
+          mkdir -p assets/screenshots/modules
+          cp screenshots/modules/*.png assets/screenshots/modules/
           python3 - <<'PY'
           from pathlib import Path
           p = Path('README.md')
           s = p.read_text()
-          if '## Website previews' not in s:
-              s = s.replace('## Overview', '## Website previews\n\n### Desktop\n\n![Desktop website screenshot](assets/screenshots/desktop.png)\n\n### Mobile\n\n![Mobile website screenshot](assets/screenshots/mobile.png)\n\n## Overview', 1)
-              p.write_text(s)
+          start = s.find('## Module screenshots')
+          if start != -1:
+              end = s.find('## Overview', start)
+              s = s[:start] + s[end:]
+          gallery = '''## Module screenshots\n\n### Hero\n![Hero section](assets/screenshots/modules/01-hero.png)\n\n### Services\n![Services section](assets/screenshots/modules/02-services.png)\n\n### Selected projects\n![Projects section](assets/screenshots/modules/03-projects.png)\n\n### Our process\n![Process section](assets/screenshots/modules/04-process.png)\n\n### About\n![About section](assets/screenshots/modules/05-about.png)\n\n### Contact\n![Contact section](assets/screenshots/modules/06-contact.png)\n\n### Footer\n![Footer section](assets/screenshots/modules/07-footer.png)\n\n## Website previews\n\n### Desktop\n![Desktop website screenshot](assets/screenshots/desktop.png)\n\n### Tablet\n![Tablet website screenshot](assets/screenshots/tablet.png)\n\n### Mobile\n![Mobile website screenshot](assets/screenshots/mobile.png)\n\n### Small mobile\n![Small mobile website screenshot](assets/screenshots/small-mobile.png)\n\n'''
+          if '## Module screenshots' not in s:
+              s = s.replace('## Overview', gallery + '## Overview', 1)
+          p.write_text(s)
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
