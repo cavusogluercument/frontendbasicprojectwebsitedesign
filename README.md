@@ -6,15 +6,15 @@ A responsive, single-page creative studio website built with semantic HTML, mode
 
 **Live website:** https://cavusogluercument.github.io/frontendbasicprojectwebsitedesign/
 
-## Website previews
+## Responsive previews
 
-### Desktop
+| Desktop | Tablet |
+|---|---|
+| ![Desktop](assets/screenshots/desktop.png) | ![Tablet](assets/screenshots/tablet.png) |
 
-![Desktop website screenshot](assets/screenshots/desktop.png)
-
-### Mobile
-
-![Mobile website screenshot](assets/screenshots/mobile.png)
+| Mobile | Small mobile |
+|---|---|
+| ![Mobile](assets/screenshots/mobile.png) | ![Small mobile](assets/screenshots/small-mobile.png) |
 
 ## Module screenshots
 
@@ -38,20 +38,6 @@ A responsive, single-page creative studio website built with semantic HTML, mode
 
 ### Footer
 ![Footer section](assets/screenshots/modules/07-footer.png)
-
-## Website previews
-
-### Desktop
-![Desktop website screenshot](assets/screenshots/desktop.png)
-
-### Tablet
-![Tablet website screenshot](assets/screenshots/tablet.png)
-
-### Mobile
-![Mobile website screenshot](assets/screenshots/mobile.png)
-
-### Small mobile
-![Small mobile website screenshot](assets/screenshots/small-mobile.png)
 
 ## Overview
 
