@@ -133,7 +133,7 @@ GitHub Actions runs the same checks on pushes and pull requests targeting main.
 
 ## Browser tests and screenshots
 
-The browser workflow runs Chromium checks at 1440, 768, 390 and 320 pixels, including mobile menu interaction, JavaScript runtime errors and horizontal overflow. Full-page PNG screenshots are available as the `website-screenshots` artifact on completed [browser workflow runs](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/workflows/browser.yml).
+The browser workflow runs Chromium checks at 1440, 768, 390 and 320 pixels, including mobile menu interaction, JavaScript runtime errors and horizontal overflow. Full-page and section-level PNG screenshots are committed under `assets/screenshots/` and embedded in this README.
 
 Verified browser test: [successful Chromium run and screenshots](https://github.com/cavusogluercument/frontendbasicprojectwebsitedesign/actions/runs/50518748836). Verified screenshots are committed permanently under `assets/screenshots/` and embedded above.
 
