@@ -16,6 +16,43 @@ A responsive, single-page creative studio website built with semantic HTML, mode
 
 ![Mobile website screenshot](assets/screenshots/mobile.png)
 
+## Module screenshots
+
+### Hero
+![Hero section](assets/screenshots/modules/01-hero.png)
+
+### Services
+![Services section](assets/screenshots/modules/02-services.png)
+
+### Selected projects
+![Projects section](assets/screenshots/modules/03-projects.png)
+
+### Our process
+![Process section](assets/screenshots/modules/04-process.png)
+
+### About
+![About section](assets/screenshots/modules/05-about.png)
+
+### Contact
+![Contact section](assets/screenshots/modules/06-contact.png)
+
+### Footer
+![Footer section](assets/screenshots/modules/07-footer.png)
+
+## Website previews
+
+### Desktop
+![Desktop website screenshot](assets/screenshots/desktop.png)
+
+### Tablet
+![Tablet website screenshot](assets/screenshots/tablet.png)
+
+### Mobile
+![Mobile website screenshot](assets/screenshots/mobile.png)
+
+### Small mobile
+![Small mobile website screenshot](assets/screenshots/small-mobile.png)
+
 ## Overview
 
 E&C Studio is an agency-style landing page concept. It combines an editorial layout, a restrained dark palette, mint accents and custom CSS artwork to present digital design and development services.
